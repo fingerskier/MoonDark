@@ -2,7 +2,7 @@
 Family command center
 
 ## Features
-* Local Postgres database
+* Local Postgres database for all data
 * Shared calendar
 * ToDo lists / chores
 * Chore assignment and claiming
