@@ -8,11 +8,14 @@ Family command center
 * Chore assignment and claiming
 * Use local Hermes agent- dedicated `moondark` profile
 * Use local home-assistant?
-* PWA webapp
+* Interfaces
+  * fun & engaging (all ages)
+  * PWA webapp
+  * wall-mount TV/touchscreen/desktop app
 * Google Oauth login
   * admin whitelists accounts either prior or after a requested login
 * Marauder's map
-  * map of the house and surrounding areas
+  * map of one or more houses and surrounding areas
   * member's location
   * control connected devices
 * grocery list(s)
