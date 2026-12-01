@@ -1,0 +1,16 @@
+[Unit]
+Description=MoonDark family command center
+After=network.target
+
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/moondark
+EnvironmentFile=-/etc/moondark.env
+ExecStart=/opt/moondark/.venv/bin/python /opt/moondark/moondark.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

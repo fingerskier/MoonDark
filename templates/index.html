@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="15">
+<title>MoonDark · Service status</title>
+<style>
+:root {color-scheme: dark; font: 110%/1.55 "DM Sans", system-ui, sans-serif; background: #12182a; color: #edf0fa}
+main {max-width: 38rem; margin: 10vh auto; padding: 1rem}
+h1 {font: 3rem Georgia, serif; margin: 0}
+h2 {font-size: 1.3rem}
+dl {border-top: 1px solid #505975}
+dt {margin-top: 1rem; font-weight: 650}
+dd {margin: .25rem 0 1rem; color: #e5c389}
+dd.ok {color: #9ce2bd}
+</style>
+<main>
+<h1>MoonDark</h1>
+<h2>{{ 'All services ready' if status == 'ready' else 'Waiting for services' }}</h2>
+<dl>
+{% for name, detail in services.items() %}
+<dt>{{ name }}</dt><dd class="{{ 'ok' if detail == 'Ready' else '' }}">{{ detail }}</dd>
+{% endfor %}
+</dl>
+</main>
+</html>
