@@ -16,3 +16,6 @@ Family command center
   * member's location
   * control connected devices
 * grocery list(s)
+* MoonDark presents as the character "Julian" to users
+  * app gives a chat interface to Julian (text & voice)
+ 
